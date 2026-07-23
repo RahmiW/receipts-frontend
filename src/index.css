@@ -1,0 +1,58 @@
+:root {
+  --bg: #121316;
+  --bg-elevated: #1c1e23;
+  --bg-input: #202226;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  --text: #f2f2f4;
+  --text-muted: #9a9ca6;
+
+  --accent: #ff5c38;
+  --accent-hover: #ff7452;
+  --accent-active: #e0491f;
+  --accent-glow: rgba(255, 92, 56, 0.35);
+
+  --cold: #4da3ff;
+
+  --shadow-card:
+    0 20px 60px -20px rgba(0, 0, 0, 0.6), 0 8px 24px -12px rgba(0, 0, 0, 0.5);
+
+  --radius-lg: 20px;
+  --radius-md: 12px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/145% var(--sans);
+}
+
+h1 {
+  margin: 0;
+  font-weight: 700;
+  color: var(--text);
+}
+
+p {
+  margin: 0;
+}

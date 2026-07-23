@@ -1,0 +1,16 @@
+export const SPORTS = [
+  { value: 'NBA', label: 'NBA' },
+  { value: 'WNBA', label: 'WNBA' },
+  { value: 'MLB', label: 'MLB' },
+  { value: 'SUMMER_LEAGUE', label: 'Summer League' },
+  { value: 'NFL', label: 'NFL' },
+  { value: 'NHL', label: 'NHL' },
+  { value: 'EPL', label: 'EPL' },
+  { value: 'LA_LIGA', label: 'La Liga' },
+  { value: 'SERIE_A', label: 'Serie A' },
+  { value: 'BUNDESLIGA', label: 'Bundesliga' },
+  { value: 'LIGUE_1', label: 'Ligue 1' },
+  { value: 'MLS', label: 'MLS' },
+  { value: 'CHAMPIONS_LEAGUE', label: 'Champions League' },
+  { value: 'CRICKET', label: 'Cricket' },
+];
