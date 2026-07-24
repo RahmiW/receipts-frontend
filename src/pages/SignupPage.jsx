@@ -1,11 +1,12 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { signupUser, loginUser } from '../lib/api';
 import { saveSession } from '../lib/auth';
 import { SPORTS } from '../lib/sports';
 import './AuthPage.css';
 
 function SignupPage() {
+  const navigate = useNavigate();
   const [userName, setUserName] = useState('');
   const [password, setPassword] = useState('');
   const [bio, setBio] = useState('');
@@ -27,7 +28,7 @@ function SignupPage() {
       await signupUser({ userName, password, bio, preferredTags: selectedSports });
       const { token, user } = await loginUser(userName, password);
       saveSession(token, user);
-      // where this navigates next gets wired up later
+      navigate('/feed', { replace: true });
     } catch (err) {
       setError(err.message);
     } finally {

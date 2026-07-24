@@ -1,0 +1,105 @@
+.feed-page {
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  padding: 48px 24px;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(255, 92, 56, 0.08), transparent),
+    var(--bg);
+}
+
+.feed-container {
+  width: 100%;
+  max-width: 600px;
+}
+
+.feed-container h1 {
+  margin: 0 0 24px;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--text);
+}
+
+.feed-status {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+.feed-error {
+  padding: 12px 14px;
+  background: rgba(255, 69, 87, 0.1);
+  border: 1px solid rgba(255, 69, 87, 0.3);
+  border-radius: var(--radius-md);
+  color: #ff8090;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.take-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.take-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 20px 24px;
+}
+
+.take-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.take-card__author {
+  font-weight: 600;
+  color: var(--text);
+  font-size: 15px;
+}
+
+.take-card__tag {
+  padding: 4px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--bg-input);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.take-card__content {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
+.take-card__reactions {
+  display: flex;
+  gap: 16px;
+}
+
+.take-card__reaction {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.take-card__reaction--heat {
+  color: var(--accent);
+}
+
+.take-card__reaction--cold {
+  color: var(--cold);
+}

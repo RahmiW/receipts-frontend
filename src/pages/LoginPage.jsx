@@ -1,10 +1,11 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { loginUser } from '../lib/api';
 import { saveSession } from '../lib/auth';
 import './AuthPage.css';
 
 function LoginPage() {
+  const navigate = useNavigate();
   const [userName, setUserName] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
@@ -17,7 +18,7 @@ function LoginPage() {
     try {
       const { token, user } = await loginUser(userName, password);
       saveSession(token, user);
-      // where this navigates next gets wired up later
+      navigate('/feed', { replace: true });
     } catch (err) {
       setError(err.message);
     } finally {
